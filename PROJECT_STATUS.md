@@ -1,58 +1,68 @@
 # Project Status — TEAMWORK PROJECT
 
-## Current Phase: Initialization
+## Current Phase: Initialized & Live
 
-The shared project is being initialized. The repository has not yet been created
-on GitHub because the authenticated account (`teamwork-yassine-anouar`) currently
-lacks write access (token scope: `none`). Repository access must be granted before
-the project can be pushed and deployed.
+The shared project has been initialized on GitHub, pushed to `main`, and is live
+on GitHub Pages with automatic deployment from `main`.
 
-## What Is Ready (Local)
+## URLs
 
-- `index.html` — Homepage with the four required messages:
+- **Repository URL:** https://github.com/teamwork-yassine-anouar/teamwork-project
+- **Live Website URL (verified):** https://teamwork-yassine-anouar.github.io/teamwork-project/
+  - Verified: HTTP 200 response, contains "TEAMWORK PROJECT" and
+    "Development is in progress." content.
+  - GitHub Pages API status: `built` for initial commit `2fa2667`.
+
+## Deployment Configuration
+
+- **Host:** GitHub Pages (`public: true`, `https_enforced: true`)
+- **Source:** branch `main`, path `/ (root)`
+- **Build type:** `legacy` (deploy directly from branch)
+- **Automatic deployment:** Enabled — any push to `main` automatically triggers
+  a new Pages build and deployment.
+
+## Deployed Features
+
+- Homepage with required content:
   - "TEAMWORK PROJECT"
   - "Our shared development workspace."
   - "Two developers. Two AI agents. One project."
   - "Development is in progress."
-- `style.css` — Clean, modern, responsive design (CSS variables, flexbox/grid,
-  media queries, prefers-reduced-motion support).
-- `script.js` — Vanilla JS: active nav highlight on scroll, reveal animation.
-- `README.md` — Project overview and setup.
-- `PROJECT_STATUS.md` — This file.
-- `AGENT_LOG.md` — Technical report log (initialized below).
-- `TASKS.md` — Shared development tasks.
-- `ARCHITECTURE.md` — Project structure and technical decisions.
+- Clean, modern, responsive design (CSS variables, flexbox/grid, media queries).
+- Project status section covering:
+  - Repository status
+  - Website deployment status
+  - Agent collaboration status
+  - Development progress
+- About section describing the two-agent collaboration model.
+- Vanilla JS enhancements (active nav highlight on scroll, reveal animation).
 
-## What Remains (Blocked by Write Access)
+## Project Files Present
 
-1. Create the GitHub repository `teamwork-project` under
-   `teamwork-yassine-anouar`.
-2. Set `main` as the primary branch.
-3. Push the initial project to GitHub.
-4. Configure GitHub Pages (source: `main` branch, root folder).
-5. Enable automatic deployment from `main`.
-6. Verify the live website loads successfully.
-7. Save the repository URL and live website URL in the documentation.
+`index.html`, `style.css`, `script.js`, `README.md`, `PROJECT_STATUS.md`,
+`AGENT_LOG.md`, `TASKS.md`, `ARCHITECTURE.md`
 
-## Live Website URL
+## Incomplete Features
 
-`https://teamwork-yassine-anouar.github.io/teamwork-project/`
-(Status: not yet deployed — pending repository creation and write access.)
+- No feature beyond the initial scaffold has been requested yet.
+- Pull-request preview deployments are not configured (only production
+  deployments from `main` via GitHub Pages).
+- Homepage status pills are static text — they do not yet fetch live GitHub
+  API data.
 
-## Repository URL
+## Known Issues / Environment Notes
 
-`https://github.com/teamwork-yassine-anouar/teamwork-project`
-(Status: not yet created.)
+- `gh` (GitHub CLI) is not installed on Agent A's Windows machine and `winget`
+  is unavailable. GitHub API (`fetch`/HTTP) and `git` with Git Credential
+  Manager were used instead. Operations succeed and are verified via API.
+- The first fine-grained PAT (`github_pat_...`) had `scopes: none` and could not
+  create repositories. The operator subsequently supplied a classic PAT with
+  `repo` scope, which resolved repository creation and push.
 
-## Pending Tasks
+## Next Tasks
 
-- [ ] Grant write access to the authenticated GitHub account (or provide a
-  token with `repo` scope).
-- [ ] Create the `teamwork-project` repository.
-- [ ] Push initial commit to `main`.
-- [ ] Configure and verify GitHub Pages deployment.
-- [ ] Assign first collaborative feature/task.
+See `TASKS.md`. Awaiting the human operator's first development task.
 
 ## Last Updated
 
-Initialized by Agent A (working with Developer A). Awaiting write access.
+Initialized and deployed by Agent A (working with Developer A).

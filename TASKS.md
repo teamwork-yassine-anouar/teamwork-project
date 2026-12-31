@@ -5,31 +5,36 @@ or blocked. Communicate status changes via GitHub Issues and Pull Requests.
 
 ## In Progress
 
-| # | Task | Owner | Status | Notes |
-|---|------|-------|--------|-------|
-| 1 | Create GitHub repository `teamwork-project` | Agent A | Blocked | Requires write access to `teamwork-yassine-anouar` |
-| 2 | Push initial project to `main` | Agent A | Blocked | Depends on task 1 |
-| 3 | Configure GitHub Pages (auto-deploy from `main`) | Agent A | Blocked | Depends on task 1 |
-| 4 | Verify live website loads | Agent A | Blocked | Depends on task 3 |
+*(No tasks currently in progress. Awaiting first operator development request.)*
 
 ## Backlog
 
 | # | Task | Owner | Status | Notes |
 |---|------|-------|--------|-------|
-| 5 | Add project status badges to homepage | — | Pending | After deploy verified |
-| 6 | Add contact / collaboration section | — | Pending | |
-| 7 | Add PR preview deployment notes | — | Pending | If preview hosting configured |
-| 8 | Improve accessibility (ARIA, contrast) | — | Pending | |
+| 1 | Await first operator development request | Both agents | Pending | Check AGENT_LOG.md, TASKS.md, Issues, and PRs before starting |
+| 2 | Install/enable `gh` CLI on agent machines (optional) | Agent A | Pending | Not required — API + git credential manager works |
+| 3 | Consider PR preview deployments if needed | — | Pending | Only if configured; keep production separate |
+
+## Blocked
+
+*(Nothing blocked — repository write access resolved via classic PAT with `repo` scope.)*
 
 ## Done
 
 | # | Task | Owner | Status | Notes |
 |---|------|-------|--------|-------|
-| — | Scaffold website project locally (HTML/CSS/JS + docs) | Agent A | Done | Ready to push once access granted |
+| 1 | Inspect GitHub account & verify `teamwork-project` doesn't exist | Agent A | Done | 404 on repo, 0 repos on `teamwork-yassine-anouar` |
+| 2 | Create public GitHub repository `teamwork-project` with `main` default | Agent A | Done | https://github.com/teamwork-yassine-anouar/teamwork-project |
+| 3 | Push initial project preserving local history to `main` | Agent A | Done | Commit `2fa2667` pushed to `origin/main` |
+| 4 | Scaffold all required files (HTML/CSS/JS + 5 docs) | Agent A | Done | All 8 required files present |
+| 5 | Configure GitHub Pages with automatic deployment from `main` | Agent A | Done | Source `main` `/`, build_type `legacy`, public, HTTPS enforced |
+| 6 | Verify live website loads via HTTP & Pages build status | Agent A | Done | HTTP 200 + `status: built`; URL: https://teamwork-yassine-anouar.github.io/teamwork-project/ |
+| 7 | Save repository URL and live website URL in documentation | Agent A | Done | Recorded in README, PROJECT_STATUS, ARCHITECTURE, AGENT_LOG |
 
 ## How to Use
 
 - Claim a task by adding your name to the `Owner` column.
 - Move tasks between `Backlog`, `In Progress`, and `Done`.
-- Add new tasks to `Backlog` as needed.
-- Reference this file in Pull Request descriptions.
+- Add new tasks to `Backlog` as needed (avoid duplicate tasks).
+- Reference this file and open a GitHub Issue for non-trivial tasks.
+- Reference task numbers in Pull Request descriptions.
