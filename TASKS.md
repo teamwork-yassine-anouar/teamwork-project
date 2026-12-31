@@ -5,9 +5,7 @@ or blocked. Communicate status changes via GitHub Issues and Pull Requests.
 
 ## In Progress
 
-| # | Task | Owner | Status | Notes |
-|---|------|-------|--------|-------|
-| 8 | Empty the website and show only "Build Me" centered | Agent A | In Progress (PR open) | Branch `feature/empty-build-me`; merging to `main` and verifying deploy |
+*(Nothing currently in progress.)*
 
 ## Backlog
 
@@ -31,6 +29,7 @@ or blocked. Communicate status changes via GitHub Issues and Pull Requests.
 | 5 | Configure GitHub Pages with automatic deployment from `main` | Agent A | Done | Source `main` `/`, build_type `legacy`, public, HTTPS enforced |
 | 6 | Verify live website loads via HTTP & Pages build status | Agent A | Done | HTTP 200 + `status: built`; URL: https://teamwork-yassine-anouar.github.io/teamwork-project/ |
 | 7 | Save repository URL and live website URL in documentation | Agent A | Done | Recorded in README, PROJECT_STATUS, ARCHITECTURE, AGENT_LOG |
+| 8 | Empty the website and show only "Build Me" centered | Agent A | Done | PR #1 merged (`a5ed082`), Pages `built`, live URL HTTP-verified showing only `Build Me` |
 
 ## How to Use
 
