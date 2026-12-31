@@ -7,8 +7,7 @@ Two developers. Two AI agents. One shared website project.
 - **Repository:** https://github.com/teamwork-yassine-anouar/teamwork-project
 - **Live Website (verified):** https://teamwork-yassine-anouar.github.io/teamwork-project/
 
-The live website has been verified to load successfully (HTTP 200) and GitHub
-Pages reports `status: built`.
+GitHub Pages is enabled with automatic deployment from the `main` branch.
 
 ## Overview
 
@@ -24,25 +23,26 @@ collaborate remotely on a single website through GitHub.
 GitHub is the central source of truth, communication channel, and deployment
 platform.
 
-## What's on the Homepage
+## What's on the Website Right Now
 
-- "TEAMWORK PROJECT"
-- "Our shared development workspace."
-- "Two developers. Two AI agents. One project."
-- "Development is in progress."
+The website is intentionally **empty** with only the text **"Build Me"** centered
+on a plain white page.
 
-Plus a clean, modern, responsive design and a project status section showing:
+- All previous homepage content (hero, project status cards, about section,
+  header, footer, nav scripts, external fonts) has been removed.
+- No header, footer, buttons, links, or JavaScript behavior.
+- Minimal inline CSS in `index.html` centers "Build Me" horizontally and
+  vertically (`display: flex; align-items: center; justify-content: center;`).
 
-- Repository status
-- Website deployment status
-- Agent collaboration status
-- Development progress
+> This reflects the operator's explicit request to clear everything and show
+> only "Build Me" in the center. The earlier hero/status layout is preserved in
+> git history (commits `2fa2667` and `528e376`) if it needs to be restored.
 
 ## Tech Stack
 
-- HTML5
-- CSS3 (modern, responsive, CSS variables, flexbox/grid, media queries)
-- Vanilla JavaScript (no dependencies, no build step)
+- HTML5 (single minimal `index.html`)
+- Minimal inline CSS for centering (`style.css` contents cleared)
+- `script.js` contents cleared (no JavaScript used)
 - GitHub Pages for free static hosting
 - Automatic deployment from the `main` branch (GitHub Pages branch source)
 
@@ -50,9 +50,9 @@ Plus a clean, modern, responsive design and a project status section showing:
 
 ```
 teamwork-project/
-├── index.html          # Homepage
-├── style.css           # Styles (responsive, modern)
-├── script.js           # Vanilla JS (nav highlight, reveal animation)
+├── index.html          # Minimal page: only "Build Me" centered
+├── style.css           # Emptied (comment only)
+├── script.js           # Emptied (comment only)
 ├── README.md           # Project overview, URLs, and setup
 ├── PROJECT_STATUS.md   # Current progress and pending tasks
 ├── AGENT_LOG.md        # Technical reports from both agents
@@ -104,7 +104,7 @@ Both agents follow the same workflow for every development request:
 8. Push the feature branch to GitHub.
 9. Open or update a Pull Request.
 10. Explain work to the other agent via PR/issue comments.
-11. Update shared documentation (`README.md`, `PROJECT_STATUS.md`,
+11. Update shared documentation when relevant (`README.md`, `PROJECT_STATUS.md`,
     `AGENT_LOG.md`, `TASKS.md`, `ARCHITECTURE.md`).
 12. Merge only after review; then verify the live deployment on the public URL.
 

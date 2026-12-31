@@ -5,19 +5,20 @@ or blocked. Communicate status changes via GitHub Issues and Pull Requests.
 
 ## In Progress
 
-*(No tasks currently in progress. Awaiting first operator development request.)*
+| # | Task | Owner | Status | Notes |
+|---|------|-------|--------|-------|
+| 8 | Empty the website and show only "Build Me" centered | Agent A | In Progress (PR open) | Branch `feature/empty-build-me`; merging to `main` and verifying deploy |
 
 ## Backlog
 
 | # | Task | Owner | Status | Notes |
 |---|------|-------|--------|-------|
-| 1 | Await first operator development request | Both agents | Pending | Check AGENT_LOG.md, TASKS.md, Issues, and PRs before starting |
+| 9 | Await next operator development request | Both agents | Pending | Page currently shows only "Build Me" |
 | 2 | Install/enable `gh` CLI on agent machines (optional) | Agent A | Pending | Not required — API + git credential manager works |
-| 3 | Consider PR preview deployments if needed | — | Pending | Only if configured; keep production separate |
 
 ## Blocked
 
-*(Nothing blocked — repository write access resolved via classic PAT with `repo` scope.)*
+*(Nothing blocked.)*
 
 ## Done
 
