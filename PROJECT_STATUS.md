@@ -1,68 +1,63 @@
 # Project Status — TEAMWORK PROJECT
 
-## Current Phase: Initialized & Live
+## Current Phase: Active Development
 
-The shared project has been initialized on GitHub, pushed to `main`, and is live
-on GitHub Pages with automatic deployment from `main`.
+The shared project is initialized on GitHub, deployed on GitHub Pages, and under
+active development by two agents.
 
 ## URLs
 
 - **Repository URL:** https://github.com/teamwork-yassine-anouar/teamwork-project
 - **Live Website URL (verified):** https://teamwork-yassine-anouar.github.io/teamwork-project/
-  - Verified: HTTP 200 response, contains "TEAMWORK PROJECT" and
-    "Development is in progress." content.
-  - GitHub Pages API status: `built` for initial commit `2fa2667`.
+  - Verified via HTTP requests after deployment (expected content confirmed).
+  - GitHub Pages API `status: built` confirmed after each deployment.
 
 ## Deployment Configuration
 
 - **Host:** GitHub Pages (`public: true`, `https_enforced: true`)
 - **Source:** branch `main`, path `/ (root)`
 - **Build type:** `legacy` (deploy directly from branch)
-- **Automatic deployment:** Enabled — any push to `main` automatically triggers
-  a new Pages build and deployment.
+- **Automatic deployment:** Enabled — any push/merge to `main` automatically
+  triggers a new Pages build and deployment.
 
-## Deployed Features
+## Currently Deployed Content
 
-- Homepage with required content:
-  - "TEAMWORK PROJECT"
-  - "Our shared development workspace."
-  - "Two developers. Two AI agents. One project."
-  - "Development is in progress."
-- Clean, modern, responsive design (CSS variables, flexbox/grid, media queries).
-- Project status section covering:
-  - Repository status
-  - Website deployment status
-  - Agent collaboration status
-  - Development progress
-- About section describing the two-agent collaboration model.
-- Vanilla JS enhancements (active nav highlight on scroll, reveal animation).
+Per the operator's request ("let the website empty delete all and only type in
+the center Build Me"), the website now shows **only "Build Me" centered** on an
+empty white page.
 
-## Project Files Present
+- No header, footer, hero, project status section, about section, or scripts.
+- `index.html` contains only bare text `Build Me` inside `<body>`, centered
+  with minimal inline flexbox CSS.
+- `style.css` and `script.js` contents were cleared (files retained with a
+  single comment line each so file structure stays intact).
 
-`index.html`, `style.css`, `script.js`, `README.md`, `PROJECT_STATUS.md`,
-`AGENT_LOG.md`, `TASKS.md`, `ARCHITECTURE.md`
+## Recent Change History (Live Website)
+
+1. Initial scaffold (`2fa2667`) — full homepage with hero, status section, about.
+2. Docs + status update (`528e376`) — verified URLs added to docs, status cards
+   updated to show live deployment.
+3. Minimal "Build Me" page — requested by operator: cleared all content,
+   centered "Build Me" only.
 
 ## Incomplete Features
 
-- No feature beyond the initial scaffold has been requested yet.
-- Pull-request preview deployments are not configured (only production
-  deployments from `main` via GitHub Pages).
-- Homepage status pills are static text — they do not yet fetch live GitHub
-  API data.
+- Only "Build Me" is displayed; there are no features on the page at present.
+  Awaiting the next instruction from the operator.
+- Pull-request preview deployments are not configured (only production from `main`).
 
 ## Known Issues / Environment Notes
 
 - `gh` (GitHub CLI) is not installed on Agent A's Windows machine and `winget`
-  is unavailable. GitHub API (`fetch`/HTTP) and `git` with Git Credential
-  Manager were used instead. Operations succeed and are verified via API.
-- The first fine-grained PAT (`github_pat_...`) had `scopes: none` and could not
-  create repositories. The operator subsequently supplied a classic PAT with
-  `repo` scope, which resolved repository creation and push.
+  is unavailable. GitHub REST API and `git` with Git Credential Manager are
+  used instead. All operations are verified via API and HTTP.
+- No known issues with the minimal "Build Me" page.
 
 ## Next Tasks
 
-See `TASKS.md`. Awaiting the human operator's first development task.
+See `TASKS.md`. Awaiting the next development request from the human operator.
 
 ## Last Updated
 
-Initialized and deployed by Agent A (working with Developer A).
+Updated by Agent A (working with Developer A) after simplifying the website to
+a single centered "Build Me" text.
